@@ -1,0 +1,26 @@
+[
+    {
+        "name": "yogesh",
+        "age": 20,
+        "email": "ankurgau77t@gmail.com",
+        "pin": "c304a87b43ab7ab9410ebf60b538c971e300a04507de94b8053ff24167a8f2f1",
+        "account_number": "81SRW93",
+        "balance": 991
+    },
+    {
+        "name": "hitesh singh",
+        "age": 28,
+        "email": "hitesh34@gmail.com",
+        "pin": "c2f9a9a48cc4a00cf1efe53371d871bc0029d41b300b112918a2146b8a1a5604",
+        "account_number": "6Y2DV67",
+        "balance": 0
+    },
+    {
+        "name": "ansh goel",
+        "age": 23,
+        "email": "ansh34@gmail.com",
+        "pin": "03ac674216f3e15c761ee1a5e255f067953623c8b388b4459e13f978d7c846f4",
+        "account_number": "J768WW7",
+        "balance": 0
+    }
+]
